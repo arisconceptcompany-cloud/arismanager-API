@@ -1,0 +1,6 @@
+.env
+*.log
+api.jar
+images/
+__pycache__/
+*.pyc
